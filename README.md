@@ -1,4 +1,4 @@
-# Unknown Caller (formerly KayaKoy)
+# Unknown Caller
 
 A first-person horror game developed in **Unreal Engine**, following a repairman who answers an unknown call and finds himself trapped in a tense, terrifying experience.
 
